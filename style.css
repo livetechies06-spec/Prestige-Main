@@ -330,6 +330,28 @@ ul { list-style: none; }
   flex-wrap: wrap;
 }
 
+.hero__phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  color: rgba(255,255,255,0.85);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.hero__phone:hover {
+  color: #fff;
+}
+
+.hero__phone svg {
+  opacity: 0.85;
+}
+
 /* Hero Visual */
 .hero__visual {
   position: relative;
